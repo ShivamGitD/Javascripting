@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>age check</title>
+  </head>
+  <body>
+    <script>
+      let age = +prompt("Enter the age", "");
+
+      if (age >= 14 && age <= 90) {
+        alert("Age is in range");
+      } else {
+        alert("Age is not in range");
+      }
+
+      if (!(age >= 14 && age <= 90)) {
+        alert("Age is not in range");
+      } else {
+        alert("Age is in range");
+      }
+
+      if (age < 14 || age > 90) {
+        alert("Age is not in range");
+      } else {
+        alert("Age is in range");
+      }
+    </script>
+  </body>
+</html>
