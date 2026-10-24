@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>power</title>
+  </head>
+  <body>
+    <script>
+      function pow(number, power) {
+        let result = number;
+        for (let i = 1; i < power; i++) {
+          result *= number;
+        }
+        return result;
+      }
+      function getValue(text) {
+        while (1) {
+          num = +prompt(`Enter a ${text}`);
+          if (num <= 1) {
+            alert("Please enter natural number up from 1!");
+            continue;
+          }
+          return num;
+        }
+      }
+      let number = getValue("number");
+      let power = getValue("power");
+      alert(pow(number, power));
+    </script>
+  </body>
+</html>
