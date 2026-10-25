@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hello Object</title>
+  </head>
+  <body>
+    <script>
+      let user = {};
+      user.name = "John";
+      user.surname = "Smith";
+      alert(user.name);
+      user.name = "Pete";
+      alert(user.name);
+      delete user.name;
+      for (key in user) {
+        alert(`${key} = ${user.key}`);
+      }
+    </script>
+  </body>
+</html>

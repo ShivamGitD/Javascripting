@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sum of Salaries in objects</title>
+  </head>
+  <body>
+    <script>
+      function sumSalaries(salary) {
+        let result = 0;
+        for (let name in salary) {
+          result += salary[name];
+        }
+        return result;
+      }
+      let salaries = {
+        John: 100,
+        Ann: 160,
+        Pete: 130,
+      };
+      alert(sumSalaries(salaries));
+    </script>
+  </body>
+</html>
