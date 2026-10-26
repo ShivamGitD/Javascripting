@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>sum input numbers</title>
+  </head>
+  <body>
+    <script>
+      let array = [];
+      while (1) {
+        let value = prompt(
+          "Enter a numeric values (other types would be considered as cancellation or completion):",
+          "",
+        );
+        if (value === "" || value === null || !isFinite(value)) {
+          break;
+        }
+        array.push(+value);
+      }
+      let result = 0;
+      for (let value of array) {
+        result += value;
+      }
+      alert(result);
+    </script>
+  </body>
+</html>
