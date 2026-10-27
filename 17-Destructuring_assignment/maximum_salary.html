@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>The maximum salary</title>
+  </head>
+  <body>
+    <script>
+      function topSalary(salaries) {
+        let maxSalary = 0;
+        let topPaidPersono = null;
+        for (let [name, salary] of Object.entries(salaries)) {
+          if (maxSalary < salary) {
+            maxSalary = salary;
+            topPaidPerson = name;
+          }
+        }
+        return topPaidPerson;
+        /*
+        return Object.entries(salaries).reduce(
+          (topPaidPerson, [name, salary]) => {
+            if (maxSalary < salary) {
+              maxSalary = salary;
+              return name;
+            } else {
+              return topPaidPerson;
+            }
+          },
+          null,
+        );
+        */
+      }
+      let salaries = {
+        John: 100,
+        Pete: 300,
+        Mary: 250,
+      };
+
+      alert(topSalary(salaries));
+    </script>
+  </body>
+</html>
